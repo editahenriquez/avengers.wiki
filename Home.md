@@ -2,4 +2,4 @@
 
 Hello World
 
-### Contact me, here :)
+### Contact me [Here](Contact)
